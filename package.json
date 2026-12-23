@@ -1,0 +1,11 @@
+{
+  "devDependencies": {
+    "autoprefixer": "^10.5.2",
+    "postcss": "^8.5.18",
+    "tailwindcss": "^3.4.19"
+  },
+  "scripts":{
+    "build":"tailwindcss -i ./input.css -o ./style.css",
+    "watch":"tailwindcss -i ./input.css -o ./style.css --watch"
+  }
+}

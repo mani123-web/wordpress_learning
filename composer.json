@@ -1,0 +1,7 @@
+{
+    "autoload": {
+        "psr-4": {
+            "CA\\Tutorial_Theme\\" :"src/"
+        }
+    }
+}
